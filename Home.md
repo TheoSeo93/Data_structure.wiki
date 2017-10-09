@@ -3,4 +3,4 @@
 
 
 
-Array   Doubly Linked List   Stack
+Array           Doubly               Linked List          Stack
