@@ -10,3 +10,4 @@ Assignments Implementation into Android Applications
 
 ![](https://github.com/TheoSeo93/Data_structure/blob/master/hw4_run.gif)
 
+![](https://github.com/TheoSeo93/Data_structure/blob/master/hw4_showcase.gif)
